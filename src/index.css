@@ -25,7 +25,9 @@
 .link:hover .moveLink{
     opacity: 1;
 }
-
+::-webkit-scrollbar{
+    display: none;
+}
 @keyframes moveAnimation {
     from{
         transform: translateX(0);
